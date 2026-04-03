@@ -1,0 +1,8 @@
+flask
+flask-cors
+werkzeug
+pillow
+python-dotenv
+openvto
+google-genai
+gunicorn
